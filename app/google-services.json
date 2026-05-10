@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "700920120644",
+    "project_id": "fir-chat-app-college",
+    "storage_bucket": "fir-chat-app-college.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700920120644:android:d9b7af4e56f0f45bd20311",
+        "android_client_info": {
+          "package_name": "com.example.firebasechatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXtjdnuqsxSagDZx5qE4L3lxQuRVsQh0o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
